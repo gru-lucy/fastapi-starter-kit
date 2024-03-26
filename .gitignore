@@ -32,7 +32,6 @@ celerybeat-schedule
 .classpath
 .project
 .settings/
-.vscode/
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -74,7 +73,6 @@ docs/_build/
 # Dotenvs
 /.pnp
 .pnp.js
-.env
 env/
 ENV/
 env.bak/
@@ -85,7 +83,6 @@ test.env
 dev.env
 prod.env
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -162,3 +159,4 @@ node_modules/
 # Yarn
 .yarn/*
 !.yarn/releases
+config.bat
